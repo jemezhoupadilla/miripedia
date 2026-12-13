@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+<defs>
+<radialGradient id="g" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#fafafa"/><stop offset=".6" stop-color="#d4d6d9"/><stop offset="1" stop-color="#8f9296"/></radialGradient>
+<clipPath id="c"><circle cx="100" cy="100" r="96"/></clipPath>
+</defs>
+<circle cx="100" cy="100" r="96" fill="url(#g)"/>
+<g clip-path="url(#c)" fill="none" stroke="#7a7d82" stroke-width="1" opacity=".7">
+<ellipse cx="100" cy="100" rx="96" ry="30"/><ellipse cx="100" cy="100" rx="96" ry="64"/>
+<ellipse cx="100" cy="100" rx="30" ry="96"/><ellipse cx="100" cy="100" rx="64" ry="96"/>
+<line x1="100" y1="4" x2="100" y2="196"/><line x1="4" y1="100" x2="196" y2="100"/>
+</g>
+<g font-family="Georgia, serif" fill="#2b2d30" text-anchor="middle">
+<text x="100" y="62" font-size="34">M</text>
+<text x="58" y="112" font-size="30">Ω</text>
+<text x="146" y="100" font-size="28">И</text>
+<text x="102" y="150" font-size="26">維</text>
+<text x="150" y="150" font-size="20">A</text>
+<text x="52" y="66" font-size="18">ա</text>
+</g>
+<circle cx="100" cy="100" r="96" fill="none" stroke="#6d7075" stroke-width="1.5"/>
+</svg>

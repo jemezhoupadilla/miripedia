@@ -1,0 +1,122 @@
+--- a/js/data.js	2026-12-09 17:08:38.547667989 +0000
++++ b/js/data.js	2026-12-09 17:08:38.621016593 +0000
+@@ -14,6 +14,7 @@
+     ],
+     "intro": "The Solar System is the Sun and everything held in orbit around it by gravity, including eight planets, their moons, dwarf planets, asteroids and comets. It formed about 4.6 billion years ago and sits in one of the spiral arms of the Milky Way galaxy.",
+     "image": {
++      "src": "images/solar-system-planets.jpg",
+       "glyph": "🪐",
+       "color": "#dbe9f6",
+       "caption": "The planets orbit the Sun in roughly the same plane."
+@@ -24,6 +25,7 @@
+         "level": 2,
+         "text": "The Sun holds about 99.8 percent of the Solar System's mass. The planets are usually split into two groups according to their composition and distance from the Sun.",
+         "image": {
++          "src": "images/solar-system-sun.jpg",
+           "glyph": "🌞",
+           "color": "#fff1c9",
+           "caption": "The Sun holds almost all of the system's mass."
+@@ -83,21 +85,25 @@
+     },
+     "gallery": [
+       {
++        "src": "images/solar-system-earth.jpg",
+         "glyph": "🌍",
+         "color": "#d6e8fb",
+         "caption": "Earth, the only known world with life."
+       },
+       {
++        "src": "images/solar-system-moon.jpg",
+         "glyph": "🌕",
+         "color": "#ece9e1",
+         "caption": "The Moon, Earth's only natural satellite."
+       },
+       {
++        "src": "images/solar-system-saturn.jpg",
+         "glyph": "🪐",
+         "color": "#f4e6cf",
+         "caption": "Saturn and its wide system of rings."
+       },
+       {
++        "src": "images/solar-system-comet.jpg",
+         "glyph": "☄️",
+         "color": "#dfe3f7",
+         "caption": "Comets grow tails as they near the Sun."
+@@ -265,6 +271,7 @@
+         "caption": "Pottery and storage jars were part of daily life."
+       },
+       {
++        "src": "images/ancient-egypt-pyramids.jpg",
+         "glyph": "🔺",
+         "color": "#f7e9b8",
+         "caption": "The pyramids at Giza were royal tombs."
+@@ -295,6 +302,7 @@
+     ],
+     "intro": "The printing press is a machine that transfers text onto paper by pressing inked type against it. The version developed by Johannes Gutenberg in Mainz, Germany, in the middle of the 15th century made it practical to produce books in large numbers.",
+     "image": {
++      "src": "images/printing-press-bible.jpg",
+       "glyph": "📖",
+       "color": "#ece4d6",
+       "caption": "Printed books were far cheaper than copied manuscripts."
+@@ -305,6 +313,7 @@
+         "level": 2,
+         "text": "Gutenberg combined several existing ideas: reusable metal type, an oil-based ink and a press adapted from those used for wine and olives. His best-known work, the Gutenberg Bible, was completed around 1455.",
+         "image": {
++          "src": "images/printing-press-type.jpg",
+           "glyph": "🔤",
+           "color": "#e8e4f1",
+           "caption": "Movable metal type could be rearranged and reused."
+@@ -363,6 +372,7 @@
+     ],
+     "intro": "The Amazon Rainforest is the largest tropical rainforest on Earth, covering around 5.5 million square kilometres of South America. It surrounds the Amazon River and its many tributaries.",
+     "image": {
++      "src": "images/amazon-rainforest-canopy.jpg",
+       "glyph": "🌳",
+       "color": "#d6ecdc",
+       "caption": "Dense canopy covers much of the Amazon basin."
+@@ -422,11 +432,13 @@
+     "checkedDate": "",
+     "gallery": [
+       {
++        "src": "images/amazon-rainforest-macaw.jpg",
+         "glyph": "🦜",
+         "color": "#d9f0d2",
+         "caption": "Macaws are among the rainforest's best-known birds."
+       },
+       {
++        "src": "images/amazon-rainforest-jaguar.jpg",
+         "glyph": "🐆",
+         "color": "#f3e6c3",
+         "caption": "The jaguar is the largest cat in the Americas."
+@@ -458,6 +470,7 @@
+     ],
+     "intro": "Mount Everest is the highest mountain above sea level. In 2020, Nepal and China jointly announced its official height as 8,849 metres. It lies in the Himalayas on the border between Nepal and the Tibet region of China.",
+     "image": {
++      "src": "images/mount-everest-summit.jpg",
+       "glyph": "🏔️",
+       "color": "#e3ecf3",
+       "caption": "Everest rises above the surrounding Himalayan peaks."
+@@ -527,6 +540,7 @@
+     "checkedDate": "",
+     "gallery": [
+       {
++        "src": "images/mount-everest-north-face.jpg",
+         "glyph": "🏔️",
+         "color": "#dce8f6",
+         "caption": "Everest rises on the border of Nepal and China."
+@@ -563,6 +577,7 @@
+     ],
+     "intro": "The Internet is a global system of connected computer networks that exchange data using shared rules known as the Internet protocol suite. It carries services such as email, messaging, video and the World Wide Web.",
+     "image": {
++      "src": "images/internet-map.jpg",
+       "glyph": "🌐",
+       "color": "#e4e8f7",
+       "caption": "Millions of networks are linked together to form the Internet."
+@@ -573,6 +588,7 @@
+         "level": 2,
+         "text": "The Internet grew out of ARPANET, a research network in the United States whose first message was sent in 1969. Networks were joined together through the 1970s and 1980s, and public use expanded rapidly during the 1990s.",
+         "image": {
++          "src": "images/internet-arpanet.png",
+           "glyph": "💻",
+           "color": "#e3ebf7",
+           "caption": "Data crosses the network as small packets."
